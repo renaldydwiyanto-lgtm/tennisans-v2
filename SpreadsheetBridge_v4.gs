@@ -19,7 +19,7 @@
 // ═══════════════════════════════════════════
 const CFG = {
   BOOKING_SS_ID : '1i-bXXzvlo7tjO8iOd_B-_fF81hL21NIj9EDi5gHUMpw',
-  SYSTEM_API_URL: 'hhttps://script.google.com/macros/s/AKfycbziuz2XkMUJnNXq1vllveQZt8_LGZ74U0L9Q922EX2xRCJNSK2NsykbzhPdwpw9oc6mdw/exec',  // URL deploy System SS
+  SYSTEM_API_URL: 'https://script.google.com/macros/s/AKfycbziuz2XkMUJnNXq1vllveQZt8_LGZ74U0L9Q922EX2xRCJNSK2NsykbzhPdwpw9oc6mdw/exec',  // URL deploy System SS
   ADMIN_WA      : '6285121197200',
   ADMIN_NAME    : 'Admin Tennisans',
   OWNER_EMAIL   : '',  // optional, buat email notif
